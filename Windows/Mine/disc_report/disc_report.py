@@ -35,3 +35,5 @@ def print_disc_info(report):
 if __name__ == "__main__":
     report = disc_info()
     print_disc_info(report)
+    input("Press Enter to exit...")
+    exit(0)
