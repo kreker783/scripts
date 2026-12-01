@@ -1,0 +1,9 @@
+Export laptops info including serial numbers and also product numbers if applicable eg. AW7H4AV
+Save it in for example "export.csv" (Template hp_warranty_template.csv in folder for an guidance)
+Then open Power Shell and run:
+
+.\Run-HPWarrantyCheck.ps1 -InputCsv .\export.csv
+
+Keep in mind that if you have different name of .csv file then also replace it accordingly in this line when executing the script: 
+
+.\Run-HPWarrantyCheck.ps1 -InputCsv .\file_name.csv

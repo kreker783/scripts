@@ -1,0 +1,46 @@
+﻿2026-11-05 15:21:01  === Start on GCCM-3I5K9LSPC0 (user: adm_krzysztofek) ===
+2026-11-05 15:21:02  --- Class: Biometric (1 devices) ---
+2026-11-05 15:21:02     [AlreadyOff] Synaptics FS7606 Touch Fingerprint Sensor with PurePrint(TM)
+2026-11-05 15:21:02  --- Class: Bluetooth (2 devices) ---
+2026-11-05 15:21:02     [Disabled  ] Intel(R) Dual Bluetooth(R) PCI Enumerator
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) Wireless Bluetooth(R)
+2026-11-05 15:21:02  --- Class: HIDClass (10 devices) ---
+2026-11-05 15:21:02     [AlreadyOff] Converted Portable Device Control device
+2026-11-05 15:21:02     [AlreadyOff] I2C HID Device
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) HID Event Filter
+2026-11-05 15:21:02     [AlreadyOff] Logitech USB Input Device
+2026-11-05 15:21:02     [AlreadyOff] USB Input Device
+2026-11-05 15:21:02     [AlreadyOff] USB Input Device
+2026-11-05 15:21:02     [AlreadyOff] USB Input Device
+2026-11-05 15:21:02     [AlreadyOff] USB Input Device
+2026-11-05 15:21:02     [AlreadyOff] USB Input Device
+2026-11-05 15:21:02     [AlreadyOff] USB Input Device
+2026-11-05 15:21:02  --- Class: MEDIA (1 devices) ---
+2026-11-05 15:21:02     [AlreadyOff] Intel® Smart Sound Technology ACX Streaming for Bluetooth® LE Audio
+2026-11-05 15:21:02  --- Class: System (8 devices) ---
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) Management Engine Interface #1
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) Serial IO I2C Host Controller - 4D78
+2026-11-05 15:21:02     [Disabled  ] Intel(R) Serial IO SPI Host Controller - 4D27
+2026-11-05 15:21:02     [Disabled  ] Intel(R) Serial IO UART Host Controller - 4D25
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) Silicon Security Engine Interface
+2026-11-05 15:21:02     [Disabled  ] Intel® Smart Sound Technology BUS
+2026-11-05 15:21:02     [AlreadyOff] Intel® Smart Sound Technology Detection Verification
+2026-11-05 15:21:02     [AlreadyOff] Intel® Smart Sound Technology OED
+2026-11-05 15:21:02  --- Class: USB (8 devices) ---
+2026-11-05 15:21:02     [AlreadyOff] Generic SuperSpeed USB Hub
+2026-11-05 15:21:02     [AlreadyOff] Generic SuperSpeed USB Hub
+2026-11-05 15:21:02     [AlreadyOff] Generic USB Hub
+2026-11-05 15:21:02     [AlreadyOff] Generic USB Hub
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+2026-11-05 15:21:02     [AlreadyOff] Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+2026-11-05 15:21:02     [AlreadyOff] USB Root Hub (USB 3.0)
+2026-11-05 15:21:02     [AlreadyOff] USB Root Hub (USB 3.0)
+2026-11-05 15:21:02  SUMMARY (WMI devices): with the option: 30 | changed: 4 | already off: 26 | failed: 0
+2026-11-05 15:21:02  --- Network adapters (registry: PnPCapabilities + WDF IdleInWorkingState) ---
+2026-11-05 15:21:04     [AlreadyOff] Realtek PCIe GbE Family Controller
+2026-11-05 15:21:04     [AlreadyOff] Realtek USB GbE Family Controller
+2026-11-05 15:21:04     [Disabled  ] Intel(R) Wi-Fi 7 BE211 320MHz (PnPCapabilities 0 -> 24; IdleInWorkingState 1 -> 0)
+2026-11-05 15:21:04  SUMMARY (network adapters): changed: 1 | already off: 2 | failed/not found: 0
+2026-11-05 15:21:04  USB selective suspend disabled in active power plan (AC + DC).
+2026-11-05 15:21:04  Restarting adapter: WiFi (Intel(R) Wi-Fi 7 BE211 320MHz) - network may drop briefly
+2026-11-05 15:21:06  === Done ===

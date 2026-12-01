@@ -1,0 +1,72 @@
+﻿2026-11-19 09:35:41  === Start on GCCM-3I5K9LSPC0 (user: adm_krzysztofek) ===
+2026-11-19 09:35:43  --- Class: Biometric (1 devices) ---
+2026-11-19 09:35:43     [AlreadyOff] Synaptics FS7606 Touch Fingerprint Sensor with PurePrint(TM)
+2026-11-19 09:35:43  --- Class: Bluetooth (2 devices) ---
+2026-11-19 09:35:43     [Disabled  ] Intel(R) Dual Bluetooth(R) PCI Enumerator
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) Wireless Bluetooth(R)
+2026-11-19 09:35:43  --- Class: Display (2 devices) ---
+2026-11-19 09:35:43     [Disabled  ] Hybrid Dock 1001
+2026-11-19 09:35:43     [Disabled  ] Hybrid Dock 1001
+2026-11-19 09:35:43  --- Class: HIDClass (31 devices) ---
+2026-11-19 09:35:43     [AlreadyOff] Converted Portable Device Control device
+2026-11-19 09:35:43     [AlreadyOff] I2C HID Device
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) HID Event Filter
+2026-11-19 09:35:43     [Disabled  ] Logitech G HUB Virtual Keyboard
+2026-11-19 09:35:43     [AlreadyOff] Logitech USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [AlreadyOff] USB Input Device
+2026-11-19 09:35:43     [AlreadyOff] USB Input Device
+2026-11-19 09:35:43     [AlreadyOff] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] USB Input Device
+2026-11-19 09:35:43     [Disabled  ] Virtual HID Framework (VHF) HID device
+2026-11-19 09:35:43     [Disabled  ] Virtual HID Framework (VHF) HID device
+2026-11-19 09:35:43     [Disabled  ] Virtual HID Framework (VHF) HID device
+2026-11-19 09:35:43     [Disabled  ] Virtual HID Framework (VHF) HID device
+2026-11-19 09:35:43     [Disabled  ] Virtual HID Framework (VHF) HID device
+2026-11-19 09:35:43  --- Class: MEDIA (3 devices) ---
+2026-11-19 09:35:43     [Disabled  ] HD Audio Driver for Display Audio
+2026-11-19 09:35:43     [Disabled  ] HD Audio Driver for Display Audio
+2026-11-19 09:35:43     [AlreadyOff] Intel® Smart Sound Technology ACX Streaming for Bluetooth® LE Audio
+2026-11-19 09:35:43  --- Class: System (8 devices) ---
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) Management Engine Interface #1
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) Serial IO I2C Host Controller - 4D78
+2026-11-19 09:35:43     [Disabled  ] Intel(R) Serial IO SPI Host Controller - 4D27
+2026-11-19 09:35:43     [Disabled  ] Intel(R) Serial IO UART Host Controller - 4D25
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) Silicon Security Engine Interface
+2026-11-19 09:35:43     [Disabled  ] Intel® Smart Sound Technology BUS
+2026-11-19 09:35:43     [AlreadyOff] Intel® Smart Sound Technology Detection Verification
+2026-11-19 09:35:43     [AlreadyOff] Intel® Smart Sound Technology OED
+2026-11-19 09:35:43  --- Class: USB (8 devices) ---
+2026-11-19 09:35:43     [Disabled  ] Generic SuperSpeed USB Hub
+2026-11-19 09:35:43     [Disabled  ] Generic SuperSpeed USB Hub
+2026-11-19 09:35:43     [Disabled  ] Generic USB Hub
+2026-11-19 09:35:43     [Disabled  ] Generic USB Hub
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+2026-11-19 09:35:43     [AlreadyOff] Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+2026-11-19 09:35:43     [AlreadyOff] USB Root Hub (USB 3.0)
+2026-11-19 09:35:43     [AlreadyOff] USB Root Hub (USB 3.0)
+2026-11-19 09:35:43  SUMMARY (WMI devices): with the option: 55 | changed: 36 | already off: 19 | failed: 0
+2026-11-19 09:35:43  --- Network adapters (registry: PnPCapabilities + WDF IdleInWorkingState) ---
+2026-11-19 09:35:46     [AlreadyOff] Realtek PCIe GbE Family Controller
+2026-11-19 09:35:46     [Disabled  ] USB Ethernet (PnPCapabilities 256 -> 280)
+2026-11-19 09:35:46     [AlreadyOff] Intel(R) Wi-Fi 7 BE211 320MHz
+2026-11-19 09:35:46  SUMMARY (network adapters): changed: 1 | already off: 2 | failed/not found: 0
+2026-11-19 09:35:46  USB selective suspend disabled in active power plan (AC + DC).
+2026-11-19 09:35:46  Restarting adapter: Ethernet 5 (USB Ethernet) - network may drop briefly
+2026-11-19 09:35:48  === Done ===
