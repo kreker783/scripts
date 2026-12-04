@@ -1,6 +1,7 @@
 # import ctypes
 import subprocess
 import os
+import time
 
 # def is_admin() -> bool:
 #     try:
@@ -16,11 +17,17 @@ def windows_update():
             "-ExecutionPolicy",
             "Bypass",
             "-Command",
+            "Install-PackageProvider -Name NuGet -Force -Scope AllUsers | Out-Null;"
+            "Import-PackageProvider -Name NuGet -Force;"
+            "Install-Module -Name Microsoft.WinGet.Client -Force -Repository PSGallery | Out-Null;"
+            "Repair-WinGetPackageManager -Latest;"
+            # "Set-Service -Name wuauserv -StartupType Manual;"
+            # "Start-Service -Name wuauserv;"
             "Set-PSRepository -Name PSGallery -InstallationPolicy Trusted; "
             "if (-not (Get-Module -ListAvailable PSWindowsUpdate)) "
             "{ Install-Module PSWindowsUpdate -Force -Scope AllUsers }; "
             "Import-Module PSWindowsUpdate; "
-            "Get-WindowsUpdate -MicrosoftUpdate -AcceptAll -Install -IgnoreReboot",
+            "Get-WindowsUpdate -AcceptAll -Install -IgnoreReboot",
         ]
     )
 
@@ -34,9 +41,22 @@ def store_update():
             "-Command",
             "Get-CimInstance -Namespace 'Root\\cimv2\\mdm\\dmmap' "
             "-ClassName 'MDM_EnterpriseModernAppManagement_AppManagement01' "
-            "| Invoke-CimMethod -MethodName UpdateScanMethod"
-            "| Out-Null",
-        ]
+            "| Invoke-CimMethod -MethodName UpdateScanMethod",
+        ],
+        capture_output=True, text=True
+    )
+
+    time.sleep(10)
+
+    subprocess.run(
+        [
+            "winget", "upgrade", "--all",
+            "--include-unknown",
+            "--silent",
+            "--accept-source-agreements",
+            "--accept-package-agreements",
+        ],
+        capture_output=True, text=True,
     )
 
 def hp_update():
@@ -54,7 +74,7 @@ def hp_update():
             "/Action:Install",
             "/Selection:All",
             "/Category:All",
-            "/Silent",
+            # "/Silent",
             "/Noninteractive",
         ], 
         stdout=subprocess.DEVNULL
@@ -69,7 +89,10 @@ def main():
     windows_update()
 
     print("Starting Microsoft Store Update...")
-    store_update()
+    try:
+        store_update()
+    except Exception as e:
+        print(f"An error occurred during Microsoft Store update: {e}")
 
     print("Starting HP Update...")
     hp_update()
