@@ -2,12 +2,10 @@ import subprocess
 import sys
 import uuid
 
-from Scripts.Windows.add_users_to_shared_mailbox.add_users_to_shared_mailbox import get_users
-
 class PowerShellSession:
     def __init__(self):
         self.proc = subprocess.Popen(
-            ["pwsh", "-NoLogo", "-NoExit", "-Command", "-"],
+            ["powershell", "-NoLogo", "-NoExit", "-Command", "-"],
             stdin=subprocess.PIPE,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,  # merge errors into stdout for simplicity
@@ -44,6 +42,10 @@ def get_action():
     action = input("What do you want to do? (enable/disable) for booking: ")
     return action
 
+def get_message():
+    message = input("Provide a message for auto-deny: ")
+    return f'-AdditionalResponse "{message}"'
+
 def main():
     ps = PowerShellSession()
 
@@ -55,7 +57,8 @@ def main():
     if action == "enable":
         ps.run(f"Set-CalendarProcessing -Identity {mailbox} -AutomateProcessing AutoAccept -AllBookInPolicy $true")
     elif action == "disable":
-        ps.run(f"Set-CalendarProcessing -Identity {mailbox} -AutomateProcessing AutoAccept -AllBookInPolicy $false")
+        message = get_message()
+        ps.run(f"Set-CalendarProcessing -Identity {mailbox} -AutomateProcessing AutoAccept -AllBookInPolicy $false {message}")
     else:
         print("Invalid action. Please choose 'enable' or 'disable'.")
         ps.close()

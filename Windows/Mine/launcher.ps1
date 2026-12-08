@@ -52,7 +52,7 @@ while ($true) {
             & $python $full @($item.Arguments)
         }
     }
-    Start-Sleep -Seconds 20
+    # Start-Sleep -Seconds 20
     Write-Host ""
     Write-Host $thin -ForegroundColor DarkGray
 }
