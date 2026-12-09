@@ -3,9 +3,13 @@ param(
     [string]$username
 )
 
+Write-Host "`n"
+
 Get-ADUser $username -Properties MemberOf |
     Select-Object -ExpandProperty MemberOf |
     ForEach-Object { ($_ -split ",")[0] -replace "^CN=" } |
     Sort-Object
 
-Read-Host "Press Enter to exit..."
+Write-Host "`n"
+
+Read-Host "Press Enter to exit"

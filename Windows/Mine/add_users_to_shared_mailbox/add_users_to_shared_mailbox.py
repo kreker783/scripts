@@ -89,7 +89,7 @@ def main():
                     "  (1) Get users in the mailbox\n"
                     "  (2) Add users to shared mailbox\n"
                     "  (3) Remove users from shared mailbox\n"
-                    "  (4) Change mailbox\n"
+                    "  (4) Switch mailbox\n"
                     "  (q) Quit\n"
                     "> "
                 ).strip().lower()
@@ -123,14 +123,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-    # mailbox = get_mailbox()
-        # users = get_users()
-        # existing = existing_users(mailbox, ps)
-        # print(f"Existing users with FullAccess to {mailbox}: {existing}")
-    
-        # for user in users:
-        #     ps.run(f"Add-MailboxPermission -Identity {mailbox} -User {user} -AccessRights FullAccess -InheritanceType All")
-        #     ps.run(f"Add-RecipientPermission -Identity {mailbox} -Trustee {user} -AccessRights SendAs -Confirm:$false")
-    
-        # print("Done!")

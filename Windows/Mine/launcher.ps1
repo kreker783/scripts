@@ -2,7 +2,7 @@ Set-Location C:\
 $Scripts = @(
     @{ Name = 'Disc report';      Path = 'disc_report\disc_report.py' } # Works
     @{ Name = 'Get user uid via email (file)';   Path = 'get_user_uid_by_email\script.ps1' } 
-    @{ Name = 'Add users to shared mailbox';   Path = 'add_users_to_shared_mailbox\add_users_to_shared_mailbox.py' }
+    @{ Name = 'Manage shared mailbox';   Path = 'add_users_to_shared_mailbox\add_users_to_shared_mailbox.py' }
     @{ Name = 'Get users AD membership';   Path = 'get_users_ad_membership\get_membership.ps1' } # Works
     @{ Name = 'Change room booking options';   Path = 'room_booking\booking_options_change.py' }
 )
