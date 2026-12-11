@@ -5,6 +5,7 @@ $Scripts = @(
     @{ Name = 'Manage shared mailbox';   Path = 'add_users_to_shared_mailbox\add_users_to_shared_mailbox.py' }
     @{ Name = 'Get users AD membership';   Path = 'get_users_ad_membership\get_membership.ps1' } # Works
     @{ Name = 'Change room booking options';   Path = 'room_booking\booking_options_change.py' }
+    @{ Name = 'Check object type';   Path = 'check_object_type\check_object.py' }
 )
  
 $line = '=' * 50
@@ -52,8 +53,7 @@ while ($true) {
             & $python $full @($item.Arguments)
         }
     }
-    # Start-Sleep -Seconds 20
+    
     Write-Host ""
     Write-Host $thin -ForegroundColor DarkGray
 }
- 
